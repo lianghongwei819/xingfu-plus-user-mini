@@ -1,0 +1,66 @@
+<view class="page">
+  <view class="hero">
+    <view class="hero-title">我要装修</view>
+    <view class="hero-sub">从户型方案、风格参考到预约量房，先把需求讲清楚</view>
+  </view>
+
+  <view class="card tab-card">
+    <view class="tabs">
+      <view class="tab {{active === index ? 'active' : ''}}" wx:for="{{tabs}}" wx:key="*this" bindtap="changeTab" data-index="{{index}}">{{item}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{active === 0}}" class="card">
+    <view class="section-head">
+      <view class="section-title">户型方案库</view>
+      <view class="muted">按小区户型匹配</view>
+    </view>
+    <view class="solution" wx:for="{{plans}}" wx:key="id" bindtap="openPlan" data-id="{{item.id}}">
+      <view class="solution-img">{{item.area}}</view>
+      <view class="solution-body">
+        <view class="item-title">{{item.title}}</view>
+        <view class="item-desc">{{item.desc}}</view>
+        <view>
+          <text class="tag" wx:for="{{item.tags}}" wx:key="*this">{{item}}</text>
+        </view>
+      </view>
+      <view class="price">{{item.price}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{active === 1}}" class="card">
+    <view class="section-title">风格方案鉴赏</view>
+    <view class="style-grid">
+      <view class="style-card" wx:for="{{['现代简约','奶油风','新中式','轻奢','原木风','极简']}}" wx:key="*this">
+        <view class="style-cover">{{item}}</view>
+        <view class="style-name">{{item}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{active === 2}}" class="card">
+    <view class="section-title">720°全景样板间</view>
+    <view class="panorama">
+      <view class="panorama-title">客餐厅一体化样板间</view>
+      <view class="panorama-sub">这里后续可接入全景图、视频或外部 VR 链接</view>
+    </view>
+    <view class="ghost-btn">查看全景演示</view>
+  </view>
+
+  <view wx:if="{{active === 3}}" class="card">
+    <view class="section-title">预约装修服务</view>
+    <view class="form-line">
+      <text>服务类型</text>
+      <text class="muted">免费量房 / 方案咨询 / 套餐报价</text>
+    </view>
+    <view class="form-line">
+      <text>所在小区</text>
+      <text class="muted">安居幸福里</text>
+    </view>
+    <view class="form-line">
+      <text>期望时间</text>
+      <text class="muted">明日 10:00-18:00</text>
+    </view>
+    <view class="primary-btn" bindtap="book" data-title="预约装修服务">提交预约</view>
+  </view>
+</view>

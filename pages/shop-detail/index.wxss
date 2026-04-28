@@ -1,0 +1,29 @@
+.goods-detail-cover {
+  height: 420rpx;
+  line-height: 420rpx;
+  border-radius: 20rpx;
+  color: #ffffff;
+  background: linear-gradient(135deg, #12324a, #0f766e);
+  text-align: center;
+  font-size: 44rpx;
+  font-weight: 700;
+}
+
+.detail-title {
+  font-size: 36rpx;
+}
+
+.detail-price {
+  margin-top: 20rpx;
+  color: #d97706;
+  font-size: 42rpx;
+  font-weight: 800;
+}
+
+.bottom-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+  margin-top: 26rpx;
+  padding-bottom: 34rpx;
+}

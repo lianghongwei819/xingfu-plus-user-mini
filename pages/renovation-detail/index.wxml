@@ -1,0 +1,30 @@
+<view class="page" wx:if="{{plan}}">
+  <view class="detail-cover">
+    <view class="cover-title">{{plan.title}}</view>
+    <view class="cover-sub">{{plan.community}} · {{plan.area}} · {{plan.style}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-head">
+      <view class="section-title">方案概况</view>
+      <view class="price">{{plan.price}}</view>
+    </view>
+    <view class="item-desc">{{plan.desc}}</view>
+    <view>
+      <text class="tag" wx:for="{{plan.tags}}" wx:key="*this">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">包含服务</view>
+    <view class="item-row"><text>户型诊断</text><text class="muted">动线/采光/收纳</text></view>
+    <view class="item-row"><text>设计方案</text><text class="muted">平面图+效果参考</text></view>
+    <view class="item-row"><text>主材建议</text><text class="muted">地板/瓷砖/门窗</text></view>
+    <view class="item-row"><text>预算清单</text><text class="muted">按项目拆分</text></view>
+  </view>
+
+  <view class="bottom-actions">
+    <view class="ghost-btn">收藏方案</view>
+    <view class="primary-btn" bindtap="book">预约量房</view>
+  </view>
+</view>

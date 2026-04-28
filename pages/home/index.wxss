@@ -1,0 +1,25 @@
+.plan-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 20rpx;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #edf1f5;
+}
+
+.plan-card:last-child {
+  border-bottom: 0;
+}
+
+.package-card {
+  min-height: 210rpx;
+  padding: 22rpx;
+  border-radius: 16rpx;
+  background: #f7fbfa;
+}
+
+.package-name {
+  margin-top: 18rpx;
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #203040;
+}

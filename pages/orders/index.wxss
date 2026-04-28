@@ -1,0 +1,38 @@
+.filter-row {
+  display: flex;
+  gap: 12rpx;
+  overflow-x: auto;
+}
+
+.filter {
+  flex: 0 0 auto;
+  padding: 12rpx 24rpx;
+  border-radius: 999rpx;
+  color: #53606f;
+  background: #f1f5f9;
+  font-size: 24rpx;
+}
+
+.filter.active {
+  color: #ffffff;
+  background: #0f766e;
+}
+
+.order-card {
+  margin-top: 18rpx;
+}
+
+.order-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24rpx;
+}
+
+.ghost-small {
+  padding: 12rpx 24rpx;
+  border-radius: 999rpx;
+  color: #0f766e;
+  border: 1rpx solid #b9dfdb;
+  font-size: 24rpx;
+}

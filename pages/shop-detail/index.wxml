@@ -1,0 +1,21 @@
+<view class="page" wx:if="{{goods}}">
+  <view class="goods-detail-cover">{{goods.category}}</view>
+
+  <view class="card">
+    <view class="item-title detail-title">{{goods.name}}</view>
+    <view class="item-desc">{{goods.desc}}</view>
+    <view class="detail-price">¥{{goods.price}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">服务保障</view>
+    <view class="item-row"><text>平台优选</text><text class="muted">供应商资质审核</text></view>
+    <view class="item-row"><text>安装服务</text><text class="muted">可预约上门</text></view>
+    <view class="item-row"><text>售后保障</text><text class="muted">订单全程留痕</text></view>
+  </view>
+
+  <view class="bottom-actions">
+    <view class="ghost-btn" bindtap="addCart">加入购物车</view>
+    <view class="primary-btn" bindtap="buy">立即咨询</view>
+  </view>
+</view>

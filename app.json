@@ -1,0 +1,44 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/renovation/index",
+    "pages/renovation-detail/index",
+    "pages/shop/index",
+    "pages/shop-detail/index",
+    "pages/orders/index",
+    "pages/mine/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "幸福+",
+    "navigationBarBackgroundColor": "#12324a",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f4f7f6",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#69727d",
+    "selectedColor": "#0f766e",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/renovation/index",
+        "text": "装修"
+      },
+      {
+        "pagePath": "pages/shop/index",
+        "text": "商城"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
